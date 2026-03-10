@@ -1,4 +1,4 @@
-##Hi, I'm M Sudalai Kumar
+Hi, I'm M Sudalai Kumar
 
 Full Stack Developer | Java • React • FastAPI
 
