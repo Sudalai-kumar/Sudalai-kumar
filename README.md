@@ -1,16 +1,18 @@
-## Hi there 👋
+##Hi, I'm M Sudalai Kumar
 
-<!--
-**Sudalai-kumar/Sudalai-kumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer | Java • React • FastAPI
 
-Here are some ideas to get you started:
+Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+GoodNeighbor
+AI-powered community aid platform for Chennai
+
+GitHub Dev Explorer
+React app that analyzes GitHub profiles
+
+Library Management System
+Role-based system built with PHP & MySQL
+
+DSA
+
+150+ problems solved on LeetCode using Java
