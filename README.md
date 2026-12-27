@@ -1,6 +1,6 @@
 <div align="center">
 
-# M Sudalai Kumar
+# Sudalai Kumar M
 
 ### Full-Stack Developer · AI Builder · Problem Solver
 
